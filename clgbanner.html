@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing:border-box;
+            margin:0;
+            padding:0;
+        }
+        body{
+            font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background-image:url(logo.jpg.jpeg);
+            background-size:cover;
+            background-repeat: no-repeat;
+            background-position:center;
+            padding:20px;
+        }
+        .name{
+            background:transparent;
+            padding:10px;
+            width: 1200px;
+            border-radius:14px;
+            text-align:center;
+            position:relative;
+            top:-190px;
+            right:60px;
+        }
+        .logo{
+            width:110px;
+            height:110px;
+            margin-top:-500px;
+            margin-left:80px;
+        }
+        h1{
+            font-size:50px;
+            font-weight:500;
+            color:rgb(190, 15, 29);
+            margin-top:15px;
+        }
+        h2{
+            font-family:Georgia, 'Times New Roman', Times, serif;
+            font-size:18px;
+            font-weight:500;
+            color:rgb(26, 30, 248);
+            margin-bottom:4px;
+        }
+        .about{
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size:20px;
+            width:500px;
+            color:rgba(255, 254, 254, 0.986);
+            padding:0 6px;
+            position:relative;
+            top:400px;
+            right:150px;
+            text-align:left;
+        }
+        .enquire{
+            position:relative;
+            top:350px;
+            left:400px;
+            padding:10px 16px;
+            border-radius:10px;
+            font-size:22px;
+            font-weight:600;
+            cursor:pointer;
+            border:none;
+            transition:0.2s ease;
+            background:rgb(33, 47, 243);
+            color:rgb(243, 248, 248);
+            box-shadow:0 4px 10px cornflowerblue;
+        }
+        .enquire:hover{
+            background:rgb(117, 162, 247);
+            transform:translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+    <img class="logo"
+        src="mm.jpg.jpeg"
+        alt="logo">
+    <article class="name">
+    <header>
+        <h1>SIR M VISVESVARAYA INSTITUTE OF TECHNOLOGY</h1>
+        <h2>Affiliated to VTU,Belagavi | Approved by AICTE,New Delhi/Govt. of Karnataka | Accredited by NAAC</h2>
+    </header>
+    <p class="about">Sir M. Visvesvaraya Institute of Technology (Sir MVIT) is a Higher Education Institution in the state of Karnataka, founded by the Sri Krishnadevaraya Educational Trust in 1986. The Institute offers thirteen B.E. degree programs</p>
+    <div class="actions">
+        <button class="enquire">Enquire for Admission!</button>
+    </div>
+    </article>
+    <script>
+        document.querySelector(".enquire").addEventListener("click",function(){alert("We will reach you out shortly!")});
+    </script>
+</body>
+</html>

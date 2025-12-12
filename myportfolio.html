@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    *{
+        box-sizing: border-box;
+        margin:0;
+        padding:0;
+    }
+    body{
+        font-family:monospace;
+        min-height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        background:white;
+        padding: 20px;
+    }
+    .profile-card{
+        background:lightpink;
+        padding:24px;
+        width:320px;
+        border: radius 14px;
+        box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+        text-align:center;
+    }
+    .avatar{
+        width: 110px;
+        height: 110px;
+        border-radius:50%;
+        object-fit:cover;
+        border: 4px solid #0d0d0d;
+        box-shadow: o 4px 12px rgba(0,0,0,0.15);
+        margin-bottom:15px;
+    }
+    h1{
+        font-size: 22px;
+        font-weight: 00;
+        color: #111827;
+        margin-bottom: 4px;
+    }
+    .role{
+        font-size: 14px;
+        color: #0b0c0c;
+        margin-bottom: 16px;
+        letter-spacing: 0.3px;
+    }
+    .about{
+        font-size:14px;
+        color: #0e0e0e;
+        line-height:1.5;
+        margin-bottom:18px;
+        padding:0.3px;
+    }
+    .skills{
+        list-style:none;
+        display:flex;
+        flex-wrap:wrap;
+        gap:8px;
+        justify-content: center;
+        margin-bottom:20px;
+    }
+    .skills li{
+        background:#0a0a0a;
+        padding:6px 12px;
+        border-radius: 999px;
+        font-size: 13px;
+        color:rgb(249, 245, 245);
+        font-weight: 800;
+    }
+    .actions{
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+    .btn{
+        padding:10px 1px;
+        border-radius:10px;
+        font-size:14px;
+        font-weight:600;
+        cursor:pointer;
+        border:none;
+        transition: 0.2s ease;
+    }
+    .btn-primary{
+        background:#111827;
+        color:whitesmoke;
+        box-shadow: 0 4px 10px rgba(37,99,235,0.3);
+    }
+    .btn-primary:hover{
+        background:#1d4eb8;
+        transform:translateY(-3px);
+    }
+    .btn-ghost{
+        background:#111827;
+        color:whitesmoke;
+        border: 1px solid #d1d5db;
+    }
+    .btn-ghost:hover{
+        background:#1d4eb8;
+        transform:translateY(-3px);
+    }
+    .meta{
+        display:flex;
+        justify-content:space-between;
+        font-size: 13px;
+        color:#0e0e0e;
+        margin-top:10px;
+        border-top:1px solid #070707;
+        padding-top:12px;
+    }
+    .profile-card
+    {
+         transition:transform 0.2s ease,box-shadow 0.2s ease;
+    
+    }
+    .profile-card:hover{
+        transform:translateY(-6px);
+        box-shadow:0 12px 24px rgba(0,0,0,0.18);
+    }
+     
+    </style>
+</head>
+<body>
+    <article class="profile-card">
+        <!--All content goes here-->
+        <header>
+            <h1>Thanushree</h1>
+            <p class="role"> Student</p>
+            <img class="avatar"
+        src="image.jpg"
+        alt="Profile picture">
+        <p class="about">
+            Pursuing Information science and engineering at Sir MVIT
+        </p>
+        <ul class="skills">
+            <li> Python </li>
+            <li> C programming</li>
+            <li>Problem solving</li>
+            <li>AI</li> 
+    </ul>
+    <div class="actions">
+        <button class="btn btn-primary">Contact me</button>
+        <button class="btn btn-ghost">Download CV</button>
+    </div>
+</header>
+<div class="meta">
+    <div>Place:Bangalore</div>
+</div>
+    </article>
+    <script>
+        document.querySelector(".btn-primary").addEventListener("click",function() {alert("Thank you for contacting Thanushree")});
+        document.querySelector(".btn-ghost").addEventListener("click",function(){document.querySelector(".profile-card").style.background="white"});
+            </script>
+</body>
+</html>
